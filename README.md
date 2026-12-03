@@ -1,0 +1,1 @@
+# batocera-inventory-privacy
